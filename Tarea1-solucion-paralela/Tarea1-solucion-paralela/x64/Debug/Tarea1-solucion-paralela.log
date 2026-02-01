@@ -1,0 +1,5 @@
+﻿  Tarea1-solucion-paralela.cpp
+D:\Maestria\proyectosOMP\Tarea1-solucion-paralela\Tarea1-solucion-paralela\Tarea1-solucion-paralela.cpp(17,15): warning C4244: 'argumento': conversión de 'time_t' a 'unsigned int'; posible pérdida de datos
+D:\Maestria\proyectosOMP\Tarea1-solucion-paralela\Tarea1-solucion-paralela\Tarea1-solucion-paralela.cpp(25,23): warning C4244: '=': conversión de 'int' a 'float'; posible pérdida de datos
+D:\Maestria\proyectosOMP\Tarea1-solucion-paralela\Tarea1-solucion-paralela\Tarea1-solucion-paralela.cpp(26,23): warning C4244: '=': conversión de 'int' a 'float'; posible pérdida de datos
+  Tarea1-solucion-paralela.vcxproj -> D:\Maestria\proyectosOMP\Tarea1-solucion-paralela\x64\Debug\Tarea1-solucion-paralela.exe
